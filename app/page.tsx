@@ -1,4 +1,7 @@
+'use client';
+
 import Image from "next/image";
+import Button from "./components/Button";
 
 export default function Home() {
   return (
@@ -49,6 +52,68 @@ export default function Home() {
           >
             Read our docs
           </a>
+        </div>
+
+        <div className="w-full max-w-2xl">
+          <h2 className="text-xl font-semibold mb-4 text-center">버튼 컴포넌트 예시</h2>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <Button 
+              variant="primary" 
+              size="md" 
+              onClick={() => alert('버튼 1 클릭!')}
+            >
+              버튼 1
+            </Button>
+            <Button 
+              variant="secondary" 
+              size="md" 
+              onClick={() => alert('버튼 2 클릭!')}
+            >
+              버튼 2
+            </Button>
+            <Button 
+              variant="outline" 
+              size="md" 
+              onClick={() => alert('버튼 3 클릭!')}
+            >
+              버튼 3
+            </Button>
+            <Button 
+              variant="primary" 
+              size="lg" 
+              onClick={() => alert('버튼 4 클릭!')}
+            >
+              버튼 4
+            </Button>
+            <Button 
+              variant="secondary" 
+              size="sm" 
+              onClick={() => alert('버튼 5 클릭!')}
+            >
+              버튼 5
+            </Button>
+            <Button 
+              variant="outline" 
+              size="lg" 
+              onClick={() => alert('버튼 6 클릭!')}
+            >
+              버튼 6
+            </Button>
+            <Button 
+              variant="primary" 
+              size="sm" 
+              onClick={() => alert('버튼 7 클릭!')}
+            >
+              버튼 7
+            </Button>
+            <Button 
+              variant="secondary" 
+              size="lg" 
+              onClick={() => alert('버튼 8 클릭!')}
+            >
+              버튼 8
+            </Button>
+          </div>
         </div>
       </main>
       <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
